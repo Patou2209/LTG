@@ -1,0 +1,29 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [15.394095103721945, -4.401245670698698]
+      },
+      "properties": {
+        "name": "Bureau Technoweb",
+        "type": "bureau",
+        "description": "Bureau principal à Kinshasa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [15.400000, -4.410000]
+      },
+      "properties": {
+        "name": "Dépôt Nord",
+        "type": "depot",
+        "description": "Dépôt logistique nord"
+      }
+    }
+  ]
+}
