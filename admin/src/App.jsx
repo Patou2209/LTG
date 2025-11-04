@@ -1602,11 +1602,11 @@ export default function App() {
   return (
     <div className="layout">
       <aside className="sidebar">
-        <div style={{ fontFamily: "'Reey', cursive", fontSize: 25, marginBottom: 15 }}>
+        {/*<div style={{ fontFamily: "'Reey', cursive", fontSize: 25, marginBottom: 15 }}>
           Technoweb
-        </div>
+        </div>*/}
         <h2>
-          <i className="fas fa-users"></i> Utilisateurs
+          <i className="fas fa-location"></i> Live Tracking GPS
         </h2>
         <p className="hint">Clique un nom pour suivre sa position en direct.</p>
 
@@ -1652,7 +1652,7 @@ export default function App() {
             Follow
           </label>
 
-          <div style={{ marginTop: 10 }}>
+          <div className="mode-select" >
             <label>
               Mode :
               <select
@@ -1714,7 +1714,7 @@ export default function App() {
                   style={{ background: isOnline(ts) ? "#27ae60" : "#bbb" }}
                 />
                 <div>
-                  <span className="name">{u.name}</span> <br />
+                  <span className="name"><i className="fas fa-user-circle"></i> {u.name}</span> <br />
                   <span className="small">{ts ? formatAgo(ts) : "pas de position"}</span>
                 </div>
                 {selectedId === u.id && currentCommune && (
@@ -1742,7 +1742,7 @@ export default function App() {
               console.log("Bouton Effacer notifications cliqué");
               setNotifications([]);
             }}
-            style={{ marginBottom: 8, padding: "2px 8px", fontSize: 12 }}
+            className="delete-all-button"
           >
             Tout effacer
           </button>
